@@ -1,0 +1,62 @@
+body{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(red,blue,green );
+    text-align: center;
+    color: white;
+}
+header{
+    background: rgba(0,119,182,0.9);
+    color: white;
+    padding: 20px;
+    font-size: 28px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+.container{
+    width: 80%;
+    margin: auto;
+    padding: 20px;
+}
+.section{
+    background: rgba(255,255,255,0.9);
+    color: #003b73;
+    padding: 20px;
+    margin: 20px 0;
+    box-shadow: 0px 4px 8px rgba(0,0,0,0.3);
+    border-radius:10px ;
+}
+h2{
+    text-transform: uppercase;
+    text-decoration: underline;
+}
+.intro h2{
+    color: #ff6b6b;
+    
+}
+.margin h2{
+    color: #1e90ff;
+
+}
+.WaterConservation h2{
+color: #ffa500;
+}
+.ClimateChange h2{
+    color: #8a2be2;
+}
+.text-indent{
+    text-align: left;
+    text-indent: 50px;
+}
+.text-shadow{
+    font-size: 24px;
+    text-shadow: 2px 2px 4px gray;
+}
+.box-shadow{
+    padding: 20px;
+    width: 60%;
+    margin: auto;
+    background: rgba(255,255,255,0.9);
+    box-shadow: 5px 5px 15px rgba(0,0,0,0.4);
+}
